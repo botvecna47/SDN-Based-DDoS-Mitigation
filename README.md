@@ -1,6 +1,6 @@
 # Project-Phase-I-2026-27: SDN-Based DDoS Mitigation
 
-> **Group ID**: 3  
+> **Group ID**: 3 
 > **Academic Session**: 2026-27  
 > **Project Title**: Real-Time SDN-Based DDoS Detection & Mitigation System  
 > **Repository**: [botvecna47/Group-ID-3_SDN-Based-DDoS-Mitigation](https://github.com/botvecna47/Group-ID-3_SDN-Based-DDoS-Mitigation)  
